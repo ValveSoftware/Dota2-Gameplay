@@ -27,3 +27,11 @@ body:
       placeholder: ex. 6575941888 - 03:22
     validations:
       required: true
+    
+  - type: textarea
+    id: additional-info
+    attributes:
+      label: Additional Information
+      placeholder: Any other relevant information (e.g., hero being played, specific game state)
+    validations:
+      required: false
